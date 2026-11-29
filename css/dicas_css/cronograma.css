@@ -24,7 +24,27 @@ h2 {
     justify-content: space-between;
     padding: 20px;
     align-items: center;
+}
+
+#head img {
+    height: 100px;
+}
+
+#head a:hover { /*Hover é respindavel por indicar o que vai acontecer ao passar o maouse por cima*/
+    background-color: gray;
+    transition: 0.5s;
+}
+
+#head a {
+    text-decoration: none;
     color: white;
+    border: 1px solid white;
+    padding: 5px;
+    border-radius: 30px;
+    padding: 15px;
+    font-weight: bold;
+    margin: 10px;
+    font-size: 20px;
 }
 
 a {
@@ -119,6 +139,22 @@ caption {
     width: 1000px;
     border-radius: 20px;
     margin: 20px;
+}
+
+#footer a:hover { /*Hover é respindavel por indicar o que vai acontecer ao passar o maouse por cima*/
+    background-color: gray;
+    transition: 0.5s;
+}
+
+#footer a {
+    text-decoration: none;
+    color: white;
+    border: 1px solid white;
+    border-radius: 30px;
+    padding: 20px;
+    margin-right: 170px;
+    font-weight: bold;
+    text-align: center;
 }
 
 footer {
