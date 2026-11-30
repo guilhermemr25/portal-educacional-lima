@@ -318,10 +318,16 @@ hr {
     transition: 0.5s;
 }
 
-#final h1 {
+#exemplo a:hover {
+    transform: translateY(-8px); /*Faz o card subir*/
+    transition: 0.5s;
+}
+
+#final h1, #exemplo h1 {
     margin-top: 20px;
     margin-bottom: 0px;
 }
+
 
 #footer a:hover { /*Hover é respindavel por indicar o que vai acontecer ao passar o maouse por cima*/
     background-color: gray;
@@ -343,8 +349,9 @@ footer {
     padding: 30px;
     background-color: black;
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
+    gap: 15%;
 }
 
 footer p {
