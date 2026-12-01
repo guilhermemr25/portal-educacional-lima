@@ -118,7 +118,7 @@ a {
 .card {
     background-color: white;
     width: 30%;
-    height: 300px;
+    height: 100%;
     padding: 20px;
     text-align: center;
     border-radius: 10px;
