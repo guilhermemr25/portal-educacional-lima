@@ -6,21 +6,25 @@
 
 body {
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    background-color: gainsboro;
+    background-color: #edeff3;
 }
 
 h1 {
     font-family: Georgia, 'Times New Roman', Times, serif;
-    color:white
+    color: #0F172A;
 }
 
 h2 {
     font-family: Georgia, 'Times New Roman', Times, serif;
-    color: black;
+    color: #0F172A;
+}
+
+p {
+   color: #475569;
 }
 
 #head {
-    background-color: black;
+    background-color: #0B132B;
     display: flex;
     flex-wrap: wrap;
     justify-content: space-around;
@@ -30,14 +34,15 @@ h2 {
 }
 
 #head a:hover { /*Hover é responsavel por indicar o que vai acontecer ao passar o maouse por cima*/
-    background-color: gray;
+    background-color: #2563EB;
     transform: translateY(-4px); /*Faz o card subir*/
 }
 
 #head a {
     text-decoration: none;
+    transition: 0.2s;
+    background-color: #2a3f6e;
     color: white;
-    border: 1px solid white;
     border-radius: 20px;
     padding: 8px 12px;
     margin: 10px;
@@ -55,7 +60,7 @@ h2 {
     flex-direction: row;
     gap: 30px;
     padding: 30px;
-    background-color: silver;
+    background-color: #DBEAFE;
     align-items: center;
     border-radius: 20px;
     margin: 10px;
@@ -66,17 +71,17 @@ h2 {
     padding: 12px;
     margin-left: 10px;
     border-radius: 10px;
-    background-color: rgba(0, 17, 92, 0.884);
+    background: linear-gradient(135deg, #437bf5, #7135d8);
     color: white;
     text-decoration: none;
     width: 50%;
+    transition: 0.5s; /*comando novo: adiciona um "surgimento" do item conforme o tempo delimitado*/
     text-align: center;
     display: block; /*novo comando: block faz a linha ocupar o espaço interiro do card*/
 }
 
 #banner a:hover {
     transform: translateY(-8px); /*Faz o card subir*/
-    transition: 0.5s; /*comando novo: adiciona um "surgimento" do item conforme o tempo delimitado*/
 }
 
 #banner img {
@@ -124,26 +129,28 @@ h2 {
     padding: 25px;
     text-align: left;
     border-radius: 10px;
-    border-top: 10px solid rgba(7, 104, 248, 0.363) ;
-    box-shadow: 0 3px 10px black; /*adicona as sombras e a cor dela na tela*/
+    border-top: 10px solid #7135d8;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06); /*adicona as sombras e a cor dela na tela*/
+    transition: 0.5s; /*comando novo: adiciona um "surgimento" do item conforme o tempo delimitado*/
 }
 
 .card:hover { /*Comando respondavel por fazer algo quando passa o mouse*/
     transform: translateY(-10px);
-    transition: 0.5s; /*comando novo: adiciona um "surgimento" do item conforme o tempo delimitado*/
 }
 
 .card a:hover { /*Comando respondavel por fazer algo quando passa o mouse*/
     transform: translateY(-8px); /*Faz o card subir*/
-    transition: 0.5s; /*comando novo: adiciona um "surgimento" do item conforme o tempo delimitado*/
-    background-color: rgb(55, 69, 74);
+
+    background-color: #1D4ED8;
 }
 
 .card a {
     padding: 14px;
     border-radius: 8px;
-    background-color: black;
-    color: white;
+    color: white; 
+    background-color: #2563EB;
+    color: white; 
+    transition: 0.5s; /*comando novo: adiciona um "surgimento" do item conforme o tempo delimitado*/
     text-decoration: none;
     width: 80%;
     text-align: center;
@@ -167,7 +174,7 @@ h2 {
 
 footer {
     padding: 30px;
-    background-color: black;
+    background-color: #0B132B;
     display: flex;
     justify-content: center;
     gap: 15%;
@@ -179,14 +186,14 @@ footer p {
 }
 
 #footer a:hover { /*Hover é respindavel por indicar o que vai acontecer ao passar o maouse por cima*/
-    background-color: gray;
-    transition: 0.5s;
+    background-color: #2563EB;
+    transition: 0.2s;
 }
 
 #footer a {
+    background-color: #2a3f6e;
     text-decoration: none;
     color: white;
-    border: 1px solid white;
     border-radius: 30px;
     padding: 20px;
     margin-right: 170px;
