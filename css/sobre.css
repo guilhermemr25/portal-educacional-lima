@@ -1,36 +1,59 @@
- * {
+* {
  padding: 0;
  margin: 0;
  box-sizing: border-box;
 }
 
-
 body {
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    background-color: #cdd4de
+    background-color: #edeff3;
 }
-
 
 h1 {
     font-family: Georgia, 'Times New Roman', Times, serif;
-    color: snow;
+    color: #0F172A;
 }
-
 
 h2 {
     font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #0F172A;
 }
 
+p {
+   color: #475569;
+}
 
-#inicio {
-    background-color: #06142E;
-    color: white;
-    padding: 20px;
+#head {
+    background-color: #0B132B;
     display: flex;
-    justify-content: space-between;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 20px;
+    gap: 30px;
     align-items: center;
 }
 
+#head a:hover { /*Hover é responsavel por indicar o que vai acontecer ao passar o maouse por cima*/
+    background-color: #2563EB;
+    transform: translateY(-4px); /*Faz o card subir*/
+}
+
+#head a {
+    text-decoration: none;
+    transition: 0.2s;
+    background-color: #2a3f6e;
+    color: white;
+    border-radius: 20px;
+    padding: 8px 12px;
+    margin: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#head img {
+    width: 75%;
+}
 
 #banner {
     display: flex;
@@ -48,7 +71,6 @@ h2 {
 a {
     text-decoration: none;
     color: rgb(255, 252, 252);
-    border: 1px solid rgb(255, 253, 253);
     padding: 5px;
     border-radius: 5px;
     font-weight: bold;
@@ -60,12 +82,21 @@ a {
     width: 100%;
 }
 
-
-#banner h2 {
-    font-size: 28px;
-    margin-bottom: 10px;
+#banner h1 {
+    margin-bottom: 50px;
+    margin-left: 10px;
+    text-align: center;
+    text-align: left;
+    color: #ffffff;
 }
 
+#banner p {
+    margin-bottom: 50px;
+    margin-left: 10px;
+    text-align: center;
+    text-align: left;
+    color: #e3e5e6;
+}
 
 #destaques {
     padding: 20px;
@@ -135,4 +166,5 @@ h2 {
 
 img {
     width: 50%;
+    border-radius: 80px;
 }
