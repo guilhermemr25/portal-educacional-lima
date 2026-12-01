@@ -17,6 +17,11 @@ h2 {
     font-family: Georgia, 'Times New Roman', Times, serif;
 }
 
+h3 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 22px;
+}
+
 #inicio {
     background-color: #06142E;
     color: white;
@@ -39,12 +44,17 @@ h2 {
 
 a {
     text-decoration: none;
-    color: white;
-    background-color: black;
-    box-shadow: 0 3px 10px black;
+    color: black;
+    border: 1px solid black;
     padding: 5px;
     border-radius: 5px;
     font-weight: bold;
+}
+
+a:hover {
+    color: white;
+    background-color: black;
+    transition: 0.5s;
 }
 
 #img-banner {
@@ -71,8 +81,15 @@ a {
     margin-bottom: 10px;
 }
 
+#texto1 {
+    font-size: 18px;
+    padding-left: 20px;
+    padding-top: 20px;
+    background-color: rgb(214, 236, 255);
+}
+
 #destaques {
-    background-color: rgb(185, 224, 255);
+    background-color: rgb(214, 236, 255);
     padding: 5px;
     display: flex;
     flex-direction: row;
@@ -92,17 +109,27 @@ a {
     border-radius: 10px;
     justify-content: center;
     align-items: center;
+    transition: transform 0.5s;
+}
+
+.destaque:hover {
+    transform: translateY(-5px);
 }
 
 .destaque p {
-    margin-top: 10px;
-    margin-left: 10px;
-    margin-right: 10px;
+    font-size: 17px;
+    padding: 10px;
+    margin-bottom: 5px;
+}
+
+#texto2 {
+    font-size: 18x;
+    padding-left: 20px;
+    padding-top: 20px;
 }
 
 #cards {
     padding: 20px;
-    margin-top: 20px;
     margin-bottom: 20px;
     display: flex;
     flex-direction: row;
@@ -119,10 +146,16 @@ a {
     padding: 20px;
     text-align: center;
     border-radius: 20px;
+    transition: transform 0.5s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
 }
 
 .card h4 {
-    font-size: 18px;
+    font-size: 20px;
+    margin-top: 5px;
     margin-bottom: 5px;
 }
 
@@ -132,6 +165,7 @@ a {
 
 .emoji {
     font-size: 30px;
+    margin-top: 5px;
     margin-bottom: 5px;
 }
 
