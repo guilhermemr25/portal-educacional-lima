@@ -6,24 +6,30 @@
 
 body {
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    background-color: gainsboro;
+    background-color: #edeff3;
 }
 
 h1 {
     font-family: Georgia, 'Times New Roman', Times, serif;
-    color:white;
-    margin-bottom: 20px;
-    font-size: 50px;
+    color: #0F172A;
 }
 
 h2 {
     font-family: Georgia, 'Times New Roman', Times, serif;
-    margin: 20px;
+    color: #0F172A;
 }
 
+h3 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #0F172A;
+}
+
+p {
+   color: #475569;
+}
 
 #head {
-    background-color: black;
+    background-color: #0B132B;
     display: flex;
     justify-content: space-between;
     padding: 20px;
@@ -34,28 +40,27 @@ h2 {
     height: 100px;
 }
 
-#head a:hover { /*Hover é respindavel por indicar o que vai acontecer ao passar o maouse por cima*/
-    background-color: gray;
-    transition: 0.5s;
+#head a:hover { /*Hover é responsavel por indicar o que vai acontecer ao passar o maouse por cima*/
+    background-color: #2563EB;
+    transform: translateY(-4px); /*Faz o card subir*/
 }
 
 #head a {
     text-decoration: none;
+    transition: 0.2s;
+    background-color: #2a3f6e;
     color: white;
-    border: 1px solid white;
-    padding: 5px;
-    border-radius: 30px;
-    padding: 15px;
-    font-weight: bold;
+    border-radius: 15px;
     margin: 10px;
-    font-size: 20px;
+    padding: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
 }
-
 a {
     text-decoration: none;
     color: white;
-    border: 1px solid white;
-    padding: 5px;
+    padding: 12px;
     border-radius: 5px;
     font-weight: bold;
 }
@@ -189,31 +194,73 @@ a {
 
 #banner p {
     padding: 10px;
+    color: #E2E8F0;
     font-size: 20px;
 }
 
 #banner2 p {
     padding: 10px;
+    color: #E2E8F0;
     font-size: 20px;
 }
 
 #banner3 p {
     padding: 10px;
+    color: #E2E8F0;
     font-size: 20px;
 }
 
 #banner4 p {
     padding: 10px;
     font-size: 20px;
+    color: #E2E8F0;
 }
 
 #banner5 p {
     padding: 10px;
+    color: #E2E8F0;
     font-size: 20px;
 }
 
+#banner6 p {
+    padding: 10px;
+    color: #E2E8F0;
+    font-size: 20px;
+}
+
+
+#banner h1 {
+    color:#FFFFFF;
+}
+
+#banner1 h1 {
+    color:#FFFFFF;
+}
+
+#banner2 h1 {
+    color:#FFFFFF;
+}
+
+#banner3 h1 {
+    color:#FFFFFF;
+}
+
+#banner4 h1 {
+    color:#FFFFFF;
+}
+
+#banner5 h1 {
+    color:#FFFFFF;
+}
+
+#banner6 h1 {
+    color:#FFFFFF;
+}
+
+
+
 #dicas {
-    background: gray;
+    background-color:#F1F5F9;
     padding: 30px;
 }
 
@@ -224,7 +271,6 @@ a {
     align-items: center;
     flex-wrap: wrap;
     gap: 40px;
-    
 }
 
 .card {
@@ -234,10 +280,10 @@ a {
     padding: 20px;
     text-align: left;
     border-radius: 10px;
-    border-left: 20px solid black;
+    border-left: 20px solid #411f7c;
     margin-right: 20px;
     margin-left: 20px;
-    box-shadow: 0 3px 10px black;
+    box-shadow: 0 4px 14px rgb(165, 165, 165);
 }
 
 .card p, h2 {
@@ -250,6 +296,7 @@ a {
     border-radius: 20px ;
     display: flex;
     flex-wrap: wrap;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
 }
 
 #cards1 h1 {
@@ -263,15 +310,16 @@ a {
     padding: 20px;
     text-align: left;
     border-radius: 10px;
-    border-left: 20px solid black;
+    border-left: 20px solid #411f7c;
     margin: 20px;
-    box-shadow: 0 3px 10px black;
+    box-shadow: 0 4px 14px rgb(165, 165, 165);
 }
 
 .card1 a {
     display: inline-block; /* Faz o navegador respeitar o padding vertical */
     background-color: black;
     width: 30%;
+    transition: 0.5s; /*comando novo: adiciona um "surgimento" do item conforme o tempo delimitado*/
     text-align: center;
     margin-top: 16px;
     padding: 12px;
@@ -281,7 +329,6 @@ a {
 
 .card1 a:hover {
     transform: translateY(-8px); /*Faz o card subir*/
-    transition: 0.5s; /*comando novo: adiciona um "surgimento" do item conforme o tempo delimitado*/
 }
 
 hr {
@@ -305,7 +352,8 @@ hr {
 }
 
 #final a, #exemplo a{
-    background-color: black;
+    transition: 0.5s;
+    background:linear-gradient(135deg, #3168dd, #7C3AED);
     padding: 20px ;
     margin-top: 20px;
     margin-bottom: 20px;
@@ -329,31 +377,31 @@ hr {
 }
 
 
+footer {
+    padding: 30px;
+    background-color: #0B132B;
+    display: flex;
+    justify-content: center;
+    gap: 15%;
+    align-items: center;
+}
+
+footer p {
+    color: white;
+}
+
 #footer a:hover { /*Hover é respindavel por indicar o que vai acontecer ao passar o maouse por cima*/
-    background-color: gray;
-    transition: 0.5s;
+    background-color: #2563EB;
+    transition: 0.2s;
 }
 
 #footer a {
+    background-color: #2a3f6e;
     text-decoration: none;
     color: white;
-    border: 1px solid white;
     border-radius: 30px;
     padding: 20px;
     margin-right: 170px;
     font-weight: bold;
     text-align: center;
-}
-
-footer {
-    padding: 30px;
-    background-color: black;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 15%;
-}
-
-footer p {
-    color: white;
 }
