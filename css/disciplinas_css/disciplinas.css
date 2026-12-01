@@ -1,0 +1,114 @@
+* {
+ padding: 0;
+ margin: 0;
+ box-sizing: border-box;
+}
+
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: gainsboro;
+}
+
+h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color:white
+}
+
+h2 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: black;
+}
+
+#head {
+    background-color: black;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 20px;
+    gap: 30px;
+    align-items: center;
+}
+
+#head a:hover { /*Hover é responsavel por indicar o que vai acontecer ao passar o maouse por cima*/
+    background-color: gray;
+    transform: translateY(-4px); /*Faz o card subir*/
+}
+
+#head a {
+    text-decoration: none;
+    color: white;
+    border: 1px solid white;
+    border-radius: 20px;
+    padding: 8px 12px;
+    margin: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#head img {
+    width: 75%;
+}
+
+#materia {
+    text-align: center;
+}
+
+#cards {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+    gap: 20px;
+}
+
+.card {
+    background-color: aliceblue;
+    padding: 20px;
+    border-radius: 20px;
+    margin: 20px;
+    height: 100%;
+    width: 100%;
+}
+
+.card h3, h2, p {
+    padding-left:  20px;
+    padding-bottom: 20px;
+}
+.card .tags {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.card .tags li {
+    background-color: #ffffff;
+    color: #1f2937;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 50px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    border: 1px solid #3a0a9b;
+}
+a {
+    color: rgb(64, 22, 199);
+    border: 1px solid rgb(12, 1, 1);
+    padding: 5px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+footer {
+    padding: 30px;
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer p {
+    color: white;
+}
