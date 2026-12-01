@@ -53,7 +53,7 @@ a {
 
 a:hover {
     color: white;
-    background-color: black;
+    background-color: #06142E;
     transition: 0.5s;
 }
 
@@ -67,8 +67,8 @@ a:hover {
 }
 
 #banner img {
-    width: 340px;
-    height: 100px;
+    width: 450px;
+    height: 140px;
 }
 
 #banner h2 {
@@ -141,7 +141,7 @@ a:hover {
 
 .card {
     background-color: white;
-    box-shadow: 0 3px 10px black;
+    box-shadow: 0 2px 5px black;
     width: 30%;
     padding: 20px;
     text-align: center;

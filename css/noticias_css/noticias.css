@@ -1,0 +1,121 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #f8fbff;
+}
+
+h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+h2 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+h3 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 22px;
+}
+
+#inicio {
+    background-color: #06142E;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    border: 1px solid black;
+    padding: 5px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+a:hover {
+    color: white;
+    background-color: #06142E;
+    transition: 0.5s;
+}
+
+#banner {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    padding: 20px;
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #312e81 100%); 
+    color: white;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#banner h2 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+#banner p {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+#texto-mat, #texto-socio {
+    font-size: 20px;
+    padding-left: 20px;
+    padding-top: 20px;
+}
+
+#cards-mat, #cards-socio {
+    padding: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.card {
+    background-color: white;
+    box-shadow: 0 2px 5px black;
+    width: 30%;
+    padding: 20px;
+    text-align: center;
+    border-radius: 20px;
+    transition: transform 0.5s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card h4 {
+    font-size: 20px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.card p {
+    margin-bottom: 15px;
+}
+
+footer {
+    padding: 30px;
+    background-color: #06142E;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer p {
+    color: white;
+}
