@@ -1,70 +1,118 @@
 * {
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
+ padding: 0;
+ margin: 0;
+ box-sizing: border-box;
 }
 
 body {
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    background-color: #f8fbff;
+    background-color: #edeff3;
 }
 
 h1 {
     font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #0F172A;
 }
 
 h2 {
     font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #0F172A;
 }
 
 h3 {
-    font-family: Georgia, 'Times New Roman', Times, serif;
-    font-size: 22px;
+    font-size: 30px;
 }
 
-#inicio {
-    background-color: #06142E;
-    color: white;
-    padding: 20px;
+p {
+   color: #475569;
+}
+
+#head {
+    background-color: #0B132B;
     display: flex;
-    justify-content: space-between;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 20px;
+    gap: 30px;
     align-items: center;
+}
+
+#head a:hover { /*Hover é responsavel por indicar o que vai acontecer ao passar o maouse por cima*/
+    background-color: #2563EB;
+    transform: translateY(-4px); /*Faz o card subir*/
+}
+
+#head a {
+    text-decoration: none;
+    transition: 0.2s;
+    background-color: #2a3f6e;
+    color: white;
+    border-radius: 20px;
+    padding: 8px 12px;
+    margin: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#head img {
+    width: 75%;
 }
 
 a {
     text-decoration: none;
     color: black;
-    border: 1px solid black;
     padding: 5px;
-    border-radius: 5px;
     font-weight: bold;
-}
-
-a:hover {
-    color: white;
-    background-color: #06142E;
-    transition: 0.5s;
 }
 
 #banner {
     display: flex;
-    flex-direction: row;
-    gap: 30px;
-    padding: 20px;
-    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #312e81 100%); 
-    color: white;
+    flex-direction: column;
+    background-color:#2a3f6e;
     align-items: center;
+    text-align: center;
     justify-content: space-between;
+    gap: 20px;
+    padding: 20px;
+    max-height: 100%;
+    width: 100%;
+}
+
+#banner h1, p {
+    margin: 20px;
+    color: #FFFF;
 }
 
 #banner h2 {
-    font-size: 35px;
-    margin-bottom: 10px;
+    padding: 10px;
+    color: #b6b9cf;
 }
 
-#banner p {
-    font-size: 18px;
-    margin-bottom: 10px;
+#botao {
+    display: flex;
+}
+
+#botao a {
+    transition: 0.3s;
+    text-decoration: none;
+    background-color: white;
+    color: black;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 10px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+#botao a:hover {
+    transform: translateY(-4px);
+    background-color: #0F172A;
+    color: white;
+}
+
+#texto-mat p {
+    color: #0B132B;
 }
 
 #texto-mat, #texto-socio {
@@ -75,10 +123,9 @@ a:hover {
 
 #cards-mat, #cards-socio {
     padding: 20px;
-    margin-bottom: 20px;
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
+    justify-content: space-around;
     align-items: center;
     flex-wrap: wrap;
     gap: 30px;
@@ -87,35 +134,86 @@ a:hover {
 .card {
     background-color: white;
     box-shadow: 0 2px 5px black;
+    color: #0B132B;
     width: 30%;
     padding: 20px;
-    text-align: center;
+    text-align: left;
     border-radius: 20px;
     transition: transform 0.5s;
+    border-top: 3px solid #2563EB;
+}
+
+.card span {
+    background-color: #2563EB;
+    border-radius: 20px;
+    font-size: 13px;
+    padding: 8px;
+    margin-bottom: 30px;
+    color: white;
 }
 
 .card:hover {
     transform: translateY(-8px);
+    background-color: rgba(65, 255, 255, 0.014);
 }
 
 .card h4 {
     font-size: 20px;
     margin-top: 5px;
+    padding-top: 10px;
     margin-bottom: 5px;
 }
 
 .card p {
-    margin-bottom: 15px;
+    color: #475569;
+}
+
+.card a {
+    display: block;
+    text-align: center;
+    transition: 0.3s;
+    border-radius: 15px;
+    background: linear-gradient(135deg, #c343f5, #35d8d0);
+    color: black;
+}
+
+.card a:hover {
+    transform: translateY(-4px);
+}
+
+.card hr {
+    margin-top: 20px;
+}
+
+#cards-mat a {
+    background: linear-gradient(135deg, #f54f43, #d8d535);
 }
 
 footer {
     padding: 30px;
-    background-color: #06142E;
+    background-color: #0B132B;
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
+    gap: 15%;
     align-items: center;
 }
 
 footer p {
     color: white;
+}
+
+#footer a:hover { /*Hover é respindavel por indicar o que vai acontecer ao passar o maouse por cima*/
+    background-color: #2563EB;
+    transition: 0.2s;
+}
+
+#footer a {
+    background-color: #2a3f6e;
+    text-decoration: none;
+    color: white;
+    border-radius: 30px;
+    padding: 20px;
+    margin-right: 170px;
+    font-weight: bold;
+    text-align: center;
 }
