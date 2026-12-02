@@ -24,7 +24,7 @@ h3 {
 }
 
 p {
-   color: #475569;
+    color: #475569;
 }
 
 #head {
@@ -69,7 +69,7 @@ a {
 #banner {
     display: flex;
     flex-direction: column;
-    background-color:#2a3f6e;
+    background: linear-gradient(135deg, #0B132B 0%, #1E2952 50%, #2E1065 100%);
     align-items: center;
     text-align: center;
     justify-content: space-between;
@@ -86,7 +86,7 @@ a {
 
 #banner h2 {
     padding: 10px;
-    color: #b6b9cf;
+    color: #E2E8F0;
 }
 
 #botao {
@@ -97,7 +97,7 @@ a {
     transition: 0.3s;
     text-decoration: none;
     background-color: white;
-    color: black;
+    color: #1D4ED8;
     border-radius: 20px;
     padding: 20px;
     margin: 10px;
@@ -105,20 +105,31 @@ a {
     font-weight: bold;
 }
 
-#botao a:hover {
+#botao #mat:hover {
     transform: translateY(-4px);
-    background-color: #0F172A;
+    background-color: #2563EB;
     color: white;
 }
 
-#texto-mat p {
-    color: #0B132B;
+#botao #socio:hover {
+    transform: translateY(-4px);
+    background-color: #7C3AED;
+    color: white;
+}
+
+#texto-mat p, #texto-socio p {
+    color: #29303a;
+}
+
+#texto-mat h1, #texto-socio h1 {
+    color: #0F172A;
 }
 
 #texto-mat, #texto-socio {
     font-size: 20px;
     padding-left: 20px;
     padding-top: 20px;
+    font-weight: 400
 }
 
 #cards-mat, #cards-socio {
@@ -140,11 +151,24 @@ a {
     text-align: left;
     border-radius: 20px;
     transition: transform 0.5s;
-    border-top: 3px solid #2563EB;
+    border-top: 3px solid blue;
 }
 
-.card span {
+#cards-socio .card {
+    border-top: 3px solid purple;
+}
+
+.categoria-mat {
     background-color: #2563EB;
+    border-radius: 20px;
+    font-size: 13px;
+    padding: 8px;
+    margin-bottom: 30px;
+    color: white;
+}
+
+.categoria-socio {
+    background-color: #7C3AED;
     border-radius: 20px;
     font-size: 13px;
     padding: 8px;
@@ -154,7 +178,6 @@ a {
 
 .card:hover {
     transform: translateY(-8px);
-    background-color: rgba(65, 255, 255, 0.014);
 }
 
 .card h4 {
@@ -173,8 +196,8 @@ a {
     text-align: center;
     transition: 0.3s;
     border-radius: 15px;
-    background: linear-gradient(135deg, #c343f5, #35d8d0);
-    color: black;
+    background: linear-gradient(90deg, #6D28D9, #A855F7);
+    color: white;
 }
 
 .card a:hover {
@@ -186,7 +209,7 @@ a {
 }
 
 #cards-mat a {
-    background: linear-gradient(135deg, #f54f43, #d8d535);
+    background: linear-gradient(90deg, #1D4ED8, #0EA5E9);
 }
 
 footer {
