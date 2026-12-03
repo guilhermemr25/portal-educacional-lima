@@ -7,8 +7,10 @@
 body {
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     background-color: gainsboro;
+    display: flex;
+    flex-direction: column;
+    min-height: max-content;
 }
-
 h1 {
     font-family: Georgia, 'Times New Roman', Times, serif;
     color:white
@@ -81,9 +83,10 @@ h2 {
     flex-wrap: wrap;
     gap: 8px;
     margin-top: 20px;
+    padding-left: 20px;
 }
-
-.card .tags li {
+.card .tags li a {
+    display: inline-block;
     background-color: #ffffff;
     color: #1f2937;
     font-size: 12px;
@@ -92,13 +95,22 @@ h2 {
     border-radius: 50px;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
     border: 1px solid #3a0a9b;
+    text-decoration: none;
+    transition: 0.2s;
 }
-a {
+
+.card .tags li a:hover {
+    background-color: #3a0a9b;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+a  {
     color: rgb(64, 22, 199);
-    border: 1px solid rgb(12, 1, 1);
     padding: 5px;
     border-radius: 5px;
     font-weight: bold;
+    display: inline-block;
 }
 
 footer {
@@ -111,4 +123,5 @@ footer {
 
 footer p {
     color: white;
+    padding: 0;
 }
