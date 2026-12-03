@@ -90,6 +90,300 @@ a {
     margin: 10px;
 }
 
+#noticia-2 {
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("../../assets/img/noticias_img/noticias-mat/noticia-2.png");
+
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 150px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+#noticia-3 {
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("../../assets/img/noticias_img/noticias-mat/noticia-3.png");
+
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 150px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+#noticia-4 {
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("../../assets/img/noticias_img/noticias-mat/noticia-4.png");
+
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 150px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+#noticia-5 {
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("../../assets/img/noticias_img/noticias-mat/noticia-5.png");
+
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 150px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+#noticia-6 {
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("../../assets/img/noticias_img/noticias-mat/noticia-6.png");
+
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 150px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+#noticia-7 {
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("../../assets/img/noticias_img/noticias-mat/noticia-7.png");
+
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 150px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+#noticia-8 {
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("../../assets/img/noticias_img/noticias-mat/noticia-8.png");
+
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 150px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+#noticia-9 {
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("../../assets/img/noticias_img/noticias-mat/noticia-9.png");
+
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 150px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+#noticia-10 {
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("../../assets/img/noticias_img/noticias-mat/noticia-10.png");
+
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 150px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+#noticia-11 {
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("../../assets/img/noticias_img/noticias-mat/noticia-11.png");
+
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 150px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+#noticia-12 {
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("../../assets/img/noticias_img/noticias-mat/noticia-12.png");
+
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 150px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+#noticia-13 {
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("../../assets/img/noticias_img/noticias-mat/noticia-13.png");
+
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 150px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+#noticia-14 {
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("../../assets/img/noticias_img/noticias-mat/noticia-14.png");
+
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 150px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+#noticia-15 {
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("../../assets/img/noticias_img/noticias-mat/noticia-15.png");
+
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 150px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
 #corpo-noticia {
     padding: 20px;
     margin: 10px;
