@@ -16,7 +16,7 @@ h2 {
 #inicio {
     background-color: #06142E;
     color: white;
-    padding: 20px;
+    padding: 30px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -26,14 +26,19 @@ h2 {
     color: white;
     text-decoration: none;
     border: 1px solid white;
-    padding: 8px;
+    padding: 12px;
     border-radius: 5px;
+}
+
+#inicio img {
+    width: 130px;
+    height: 100%;
 }
 
 #banner {
     background-color: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #312e81 100%);
     color: white;
-    padding: 50px;
+    padding: 40px;
     text-align: center;
 }
 
@@ -44,36 +49,46 @@ h2 {
 
 #banner p {
     font-size: 18px;
+    line-height: 1.5;
 }
 
 #conteudo {
-    background-color: rgb(214, 236, 255);
-    padding: 30px;
+    background-color: #BFF0FF;
+    padding: 35px;
     text-align: center;
 }
 
 #conteudo h2{
+    color: #06142E;
     font-size: 28px;
     margin-bottom: 20px;
     margin-top: 20px;
 }
 
 #conteudo p{
+    color: #475569;
     font-size: 17px;
+    line-height: 1.5;
     margin-bottom: 20px;
 }
 
 .card {
     background-color: white;
-    box-shadow: 0 3px 10px black;
+    box-shadow: 0 3px 10px rgba(6, 20, 46, 0.2);
     width: 70%;
-    padding: 20px;
+    padding: 25px;
     margin: 20px;
     border-radius: 15px;
+    transition: transform 0.5s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
 }
 
 .card h3 {
     color: #06142E;
+    font-size: 21px;
     margin-bottom: 10px;
 }
 
@@ -83,5 +98,8 @@ h2 {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    color: white;
+}
+
+#footer p {
+     color: white;
 }
