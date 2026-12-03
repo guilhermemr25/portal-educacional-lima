@@ -1,0 +1,137 @@
+* {
+ padding: 0;
+ margin: 0;
+ box-sizing: border-box;
+}
+
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #edeff3;
+}
+
+h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #0F172A;
+    font-size: 40px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #0F172A;
+    font-size: 20px;
+    color: white;
+}
+
+p {
+    margin-bottom: 20px;
+    font-size: 18px;
+    text-align: justify;
+}
+
+#head {
+    background-color: #0B132B;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 20px;
+    gap: 30px;
+    align-items: center;
+}
+
+#head a:hover {
+    background-color: #2563EB;
+    transform: translateY(-4px);
+}
+
+#head a {
+    text-decoration: none;
+    transition: 0.2s;
+    background-color: #2a3f6e;
+    color: white;
+    border-radius: 20px;
+    padding: 8px 12px;
+    margin: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#head img {
+    width: 75%;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    padding: 5px;
+    font-weight: bold;
+}
+
+#noticia-1 {
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("../../assets/img/noticias_img/noticias-mat/noticia-1.png");
+
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 150px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+#corpo-noticia {
+    padding: 20px;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 0 2px 5px black;
+}
+
+#referencia {
+    margin-top: 20px;
+    margin-bottom: 0px;
+}
+
+#referencia a {
+    color: black;
+    text-decoration: underline;
+}
+
+footer {
+    padding: 30px;
+    background-color: #0B132B;
+    display: flex;
+    justify-content: center;
+    gap: 15%;
+    align-items: center;
+}
+
+footer p {
+    color: white;
+}
+
+#footer a:hover {
+    background-color: #2563EB;
+    transition: 0.2s;
+}
+
+#footer a {
+    background-color: #2a3f6e;
+    text-decoration: none;
+    color: white;
+    border-radius: 30px;
+    padding: 10px;
+    margin-right: 170px;
+    font-weight: bold;
+    text-align: center;
+}
