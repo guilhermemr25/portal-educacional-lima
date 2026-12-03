@@ -13,48 +13,55 @@ h2 {
     font-family: Georgia, 'Times New Roman', Times, serif;
 }
 
-#inicio {
+#head {
     background-color: #06142E;
+    padding: 10px;
     display: flex;
-    flex-wrap: wrap;
-    padding: 20px;
-    gap: 30px;
-    justify-content: space-around;
+    justify-content: space-between;
     align-items: center;
 }
 
-#inicio a {
-    color: white;
-    text-decoration: none;
-    border: 1px solid white;
-    padding: 12px;
-    border-radius: 5px;
-    margin: 10px;
-    font-size: 15px;
-    font-weight: bold;
-    text-align: center;
+#head article {
+    display: flex;
+    align-items: center;
 }
 
-#inicio img {
-    width: 130px;
+#head img {
+    width: 240px;
     height: 100%;
 }
 
-#banner {
-    background-color: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #312e81 100%);
+#head a {
     color: white;
-    padding: 40px;
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+#head a:hover {
+    color: #06142E;
+    background-color: white;
+}
+
+#banner {
+    background-color: linear-gradient(135deg, #06142E, #1E3A8A, #312E81);;
+    color: white;
+    padding: 50px;
     text-align: center;
+    border-bottom: 4px solid #713BEA;
 }
 
 #banner h2 {
-    font-size: 35px;
-    margin-bottom: 15px;
+    font-size: 42px;
+    margin-bottom: 20px;
+    color: #F8FBFF;
 }
 
 #banner p {
     font-size: 18px;
-    line-height: 1.5;
+    line-height: 1.6;
+    color: #BFF0FF;
 }
 
 #conteudo {
@@ -63,31 +70,66 @@ h2 {
     text-align: center;
 }
 
-#conteudo h2{
-    color: #06142E;
-    font-size: 28px;
-    margin-bottom: 20px;
-    margin-top: 20px;
+#aprendizado {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    gap: 40px;
+    padding: 20px;
+    margin: 25px;
 }
 
-#conteudo p{
-    color: #475569;
-    font-size: 17px;
-    line-height: 1.5;
+#aprendizado article {
+    width: 50%;
+}
+
+#aprendizado h2 {
+    color: #06142E;
+    font-size: 30px;
     margin-bottom: 20px;
+}
+
+#aprendizado p {
+    color: #334155;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+#aprendizado img {
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+    border-radius: 15px;
+}
+
+#conteudo h2 {
+    color: #06142E;
+    font-size: 30px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+#cards {
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
 }
 
 .card {
-    background-color: white;
+    background-color: #F8FBFF;
     box-shadow: 0 3px 10px rgba(6, 20, 46, 0.2);
-    width: 70%;
+    color: #06142E;
+    width: 45%;
     padding: 25px;
-    margin-top: 20px;
-    margin-bottom: 20px;
-    margin-left: 100%;
-    margin-right: 100%;
+    text-align: left;
     border-radius: 15px;
     transition: transform 0.5s;
+    border-top: 3px solid #713BEA;
 }
 
 .card:hover {
@@ -98,6 +140,11 @@ h2 {
     color: #06142E;
     font-size: 21px;
     margin-bottom: 10px;
+}
+
+.card p {
+    color: #475569;
+    margin-bottom: 0;
 }
 
 #footer {
