@@ -90,6 +90,301 @@ a {
     margin: 10px;
 }
 
+#noticia-17 {
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("../../assets/img/noticias_img/noticias-socio/noticia-17.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 150px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+#noticia-18 {
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.7), 
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("../../assets/img/noticias_img/noticias-socio/noticia-18.png");
+
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 150px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+
+#noticia-19 {
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("../../assets/img/noticias_img/noticias-socio/noticia-19.png");
+
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 150px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+#noticia-20 {
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("../../assets/img/noticias_img/noticias-socio/noticia-20.png");
+
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 150px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+#noticia-21 {
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("../../assets/img/noticias_img/noticias-socio/noticia-21.png");
+
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 150px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+#noticia-22 {
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("../../assets/img/noticias_img/noticias-socio/noticia-22.png");
+
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 150px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+#noticia-23 {
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("../../assets/img/noticias_img/noticias-socio/noticia-23.png");
+
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 150px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+#noticia-24 {
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("../../assets/img/noticias_img/noticias-socio/noticia-24.png");
+
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 150px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+#noticia-25 {
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("../../assets/img/noticias_img/noticias-socio/noticia-25.png");
+
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 150px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+#noticia-26 {
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("../../assets/img/noticias_img/noticias-socio/noticia-26.png");
+
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 150px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+#noticia-27 {
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("../../assets/img/noticias_img/noticias-socio/noticia-27.png");
+
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 150px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+#noticia-28 {
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("../../assets/img/noticias_img/noticias-socio/noticia-28.png");
+
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 150px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+#noticia-29 {
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("../../assets/img/noticias_img/noticias-socio/noticia-29.png");
+
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 150px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
+#noticia-30 {
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.7),
+            rgba(0, 0, 0, 0.7)
+        ),
+        url("../../assets/img/noticias_img/noticias-socio/noticia-30.png");
+
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 150px;
+    border-radius: 20px;
+    margin: 10px;
+}
+
 #corpo-noticia {
     padding: 20px;
     margin: 10px;
