@@ -126,6 +126,11 @@ a {
      border-top: 10px solid rgba(7, 103, 248, 0.635) ;
     box-shadow: 0 3px 10px black; /*adicona as sombras e a cor dela na tela*/
 }
+
+.card img {
+    height: 250px ;
+}
+
 .card:hover {
     transform: translateY(-8px);
 }
