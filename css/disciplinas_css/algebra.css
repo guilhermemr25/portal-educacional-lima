@@ -4,23 +4,46 @@
  box-sizing: border-box;
 }
 
+html, body{
+    height: 100%;
+}
+
+main {
+    gap: 20px;
+    flex-direction: column;
+    display: flex;
+    flex: 1;
+    margin: auto;
+}
+
 body {
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     background-color: gainsboro;
     display: flex;
     flex-direction: column;
-    min-height: max-content;
 }
+
 h1 {
     font-family: Georgia, 'Times New Roman', Times, serif;
     color:white
 }
 
-h2 {
+h2, p{
     font-family: Georgia, 'Times New Roman', Times, serif;
     color: black;
+    display: flex;
+    justify-content: center;
 }
 
+#materia h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+#materia p {
+    font-size: 12px;
+
+}
 #head {
     background-color: black;
     display: flex;
@@ -52,6 +75,35 @@ h2 {
     width: 75%;
 }
 
+.video-container iframe {
+    width: 100%;
+    height: 150px;
+    border: none;
+    margin-bottom: 10px;
+    border-radius: 15px;
+}
+
+.video-card, .resumo, .exercicios {
+    background-color: white;
+    padding: 25px;
+    border-radius: 30px;
+}
+
+.resumo ul {
+    display: flex;
+    gap: 12px;
+    flex-direction: column;
+     margin-bottom: 10px;
+}
+
+
+.resumo li {
+    background-color: aliceblue;
+    padding: 20px;
+    color: black;
+    border-radius: 30px;
+    margin-bottom: 10px;
+}
 footer {
     padding: 30px;
     background-color: black;
