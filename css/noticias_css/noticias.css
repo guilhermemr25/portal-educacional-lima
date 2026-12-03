@@ -59,7 +59,7 @@ p {
     width: 75%;
 }
 
-a {
+ a {
     text-decoration: none;
     color: black;
     padding: 5px;
@@ -236,7 +236,7 @@ footer p {
     color: white;
     border-radius: 30px;
     padding: 20px;
-    margin-right: 170px;
+    margin-right: 150px;
     font-weight: bold;
     text-align: center;
 }

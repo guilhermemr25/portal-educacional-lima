@@ -25,7 +25,6 @@ h2 {
 }
 
 p {
-    margin-bottom: 20px;
     font-size: 18px;
     text-align: justify;
 }
@@ -79,7 +78,7 @@ a {
 
     background-size: cover;
     background-position: center;
-    height: 300px;
+    height: 350px;
     
     color: white;
     display: flex;
@@ -100,7 +99,7 @@ a {
 
     background-size: cover;
     background-position: center;
-    height: 300px;
+    height: 350px;
     
     color: white;
     display: flex;
@@ -121,7 +120,7 @@ a {
 
     background-size: cover;
     background-position: center;
-    height: 300px;
+    height: 350px;
     
     color: white;
     display: flex;
@@ -143,7 +142,7 @@ a {
 
     background-size: cover;
     background-position: center;
-    height: 300px;
+    height: 350px;
     
     color: white;
     display: flex;
@@ -164,7 +163,7 @@ a {
 
     background-size: cover;
     background-position: center;
-    height: 300px;
+    height: 350px;
     
     color: white;
     display: flex;
@@ -185,7 +184,7 @@ a {
 
     background-size: cover;
     background-position: center;
-    height: 300px;
+    height: 350px;
     
     color: white;
     display: flex;
@@ -206,7 +205,7 @@ a {
 
     background-size: cover;
     background-position: center;
-    height: 300px;
+    height: 350px;
     
     color: white;
     display: flex;
@@ -227,7 +226,7 @@ a {
 
     background-size: cover;
     background-position: center;
-    height: 300px;
+    height: 350px;
     
     color: white;
     display: flex;
@@ -248,7 +247,7 @@ a {
 
     background-size: cover;
     background-position: center;
-    height: 300px;
+    height: 350px;
     
     color: white;
     display: flex;
@@ -269,7 +268,7 @@ a {
 
     background-size: cover;
     background-position: center;
-    height: 300px;
+    height: 350px;
     
     color: white;
     display: flex;
@@ -290,7 +289,7 @@ a {
 
     background-size: cover;
     background-position: center;
-    height: 300px;
+    height: 350px;
     
     color: white;
     display: flex;
@@ -311,7 +310,7 @@ a {
 
     background-size: cover;
     background-position: center;
-    height: 300px;
+    height: 350px;
     
     color: white;
     display: flex;
@@ -332,7 +331,7 @@ a {
 
     background-size: cover;
     background-position: center;
-    height: 300px;
+    height: 350px;
     
     color: white;
     display: flex;
@@ -353,7 +352,7 @@ a {
 
     background-size: cover;
     background-position: center;
-    height: 300px;
+    height: 350px;
     
     color: white;
     display: flex;
@@ -374,7 +373,7 @@ a {
 
     background-size: cover;
     background-position: center;
-    height: 300px;
+    height: 350px;
     
     color: white;
     display: flex;
@@ -386,10 +385,14 @@ a {
 }
 
 #corpo-noticia {
-    padding: 20px;
+    padding: 40px;
     margin: 10px;
     border-radius: 20px;
     box-shadow: 0 2px 5px black;
+}
+
+#corpo-noticia p {
+    margin-bottom: 20px;
 }
 
 #referencia {
@@ -403,7 +406,7 @@ a {
 }
 
 footer {
-    padding: 30px;
+    padding: 20px;
     background-color: #0B132B;
     display: flex;
     justify-content: center;
