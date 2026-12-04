@@ -74,7 +74,9 @@ a:hover {
     gap: 30px;
     padding: 20px;
     color: white;
-    height: 350px;
+    height: 600px;
+    border-radius: 30px;
+    margin: 10px;
     align-items: center;
     padding: 38px;
     justify-content: space-between;
@@ -121,6 +123,9 @@ a:hover {
     padding: 20px;
     text-align: center;
     background-color: rgb(214, 236, 255);
+    margin: 10px;
+    margin-bottom: 0px;
+    border-radius: 20px;
 }
 
 #texto1 h2 {
