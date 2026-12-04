@@ -22,6 +22,10 @@ h3 {
     font-size: 22px;
 }
 
+p {
+    color: #475569;
+}
+
 #inicio {
     background-color: #06142E;
     color: white;
@@ -34,11 +38,9 @@ h3 {
 a {
     text-decoration: none;
     color: black;
-    border: 1px solid black;
     padding: 5px;
     border-radius: 5px;
     font-weight: bold;
-    transition: 0.5s;
 }
 
 a:hover {
@@ -72,25 +74,27 @@ a:hover {
     gap: 30px;
     padding: 20px;
     color: white;
-    height: 400px;
+    height: 350px;
     align-items: center;
     padding: 38px;
     justify-content: space-between;
 }
 
 #banner img {
-    width: 100%;
-    height: 200px;
+    min-width: 100%;
+    height: 180px;
 }
 
 #banner h2 {
     font-size: 35px;
-    margin-bottom: 10px;
+    margin-bottom: 15px;
+    margin-top: 15px;
 }
 
 #banner p {
     font-size: 18px;
     margin-bottom: 10px;
+    color: white;
 }
 
 #banner a {
@@ -98,17 +102,30 @@ a:hover {
     color: #f8fbff;
     display: block;
     width: 50%;
-    background-color: #8200be;
+    box-shadow: 0 4px 15px rgba(124, 58, 237, 0.4);
+    background-color: #7C3AED;
+    border-radius: 25px;
     padding: 12px;
     text-align: center;
     font-size: 20px;
+    transition: 0.3s;
 }
+
+#banner a:hover {
+    background-color: rgba(121, 74, 251, 0.739);
+}
+
 
 #texto1 {
     font-size: 18px;
-    padding-left: 20px;
-    padding-top: 20px;
+    padding: 20px;
+    text-align: center;
     background-color: rgb(214, 236, 255);
+}
+
+#texto1 h2 {
+    margin-bottom: 30px;
+    margin-top: 10px;
 }
 
 #destaques {
@@ -117,7 +134,7 @@ a:hover {
     max-height: 100%;
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
     flex-wrap: wrap;
 }
@@ -146,21 +163,29 @@ a:hover {
     margin-bottom: 5px;
 }
 
+.destaque h3 {
+    padding: 10px;
+    margin-bottom: 5px;
+}
+
 #texto2 {
-    font-size: 18x;
-    padding-left: 20px;
-    padding-top: 20px;
+    padding-left: 40px;
+}
+
+#texto2 h2, p {
+    padding-top: 15px;
 }
 
 #cards {
     padding: 20px;
-    margin-bottom: 20px;
+    margin-bottom: 30px;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
     gap: 30px;
+
 }
 
 .card {
@@ -168,45 +193,70 @@ a:hover {
     box-shadow: 0 2px 5px black;
     width: 46%;
     padding: 20px;
+    margin: 15px;
     text-align: center;
+    align-items: center;
     border-radius: 20px;
-    transition: transform 0.5s;
+    transition: 0.3s;
+    border-top: 5px solid #2563EB ;
 }
 
 .card a {
     display: block;
     border-radius: 10px;
+    background: linear-gradient(135deg, #2563EB, #7C3AED);
+    color: wheat;
+    transition: 0.3s;
 }
 
 .card:hover {
     transform: translateY(-8px);
-    border: 2px solid #8200be;
+    border-top: 5px solid #7C3AED ;
+}
+.card a:hover {
+    background-color: #2563EB;
 }
 
 .card h4 {
     font-size: 20px;
-    margin-top: 5px;
-    margin-bottom: 5px;
+    margin-top: 20px;
 }
 
 .card p {
-    margin-bottom: 15px;
+    margin-bottom: 20px;
 }
 
 .emoji {
-    font-size: 30px;
+    font-size: 38px;
     margin-top: 5px;
-    margin-bottom: 5px;
+    margin-bottom: 20px;
 }
 
 footer {
     padding: 30px;
-    background-color: #06142E;
+    background-color: #0B132B;
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
+    gap: 15%;
     align-items: center;
 }
 
 footer p {
     color: white;
+}
+
+#footer a:hover { /*Hover é respindavel por indicar o que vai acontecer ao passar o maouse por cima*/
+    background-color: #2563EB;
+    transition: 0.2s;
+}
+
+#footer a {
+    background-color: #2a3f6e;
+    text-decoration: none;
+    color: white;
+    border-radius: 30px;
+    padding: 20px;
+    margin-right: 150px;
+    font-weight: bold;
+    text-align: center;
 }
