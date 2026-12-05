@@ -102,7 +102,7 @@ p {
 }
 
 #aprendizado p {
-    color: #334155;
+    color: #06142E;
     font-size: 17px;
     line-height: 1.6;
 }
@@ -147,6 +147,17 @@ p {
     transform: translateY(-5px);
 }
 
+.card ul {
+    margin-top: 15px;
+    padding-left: 20px;
+}
+
+.card li {
+    color: #475569;
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
+
 .card h3 {
     color: #06142E;
     font-size: 21px;
@@ -154,7 +165,7 @@ p {
 }
 
 .card p {
-    color: #475569;
+    color: #06142E;
     margin-bottom: 0;
 }
 
