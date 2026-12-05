@@ -121,6 +121,22 @@ p {
     margin-bottom: 20px;
 }
 
+#carreiras {
+    background-color: #1e3a8a;
+    width: 1200px;
+    padding: 25px;
+    margin-left: 120px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    border-radius: 20px;
+}
+
+#carreiras h2 {
+    color: #edeff3;
+    font-size: 30px;
+    margin-top: 20px;
+}
+
 #cards {
     padding: 20px;
     display: flex;
