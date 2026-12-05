@@ -101,7 +101,7 @@ a:hover {
 
 #banner a {
     margin-top: 30px;
-    color: #f8fbff;
+    color: white;
     display: block;
     width: 50%;
     box-shadow: 0 4px 15px rgba(124, 58, 237, 0.4);
@@ -210,7 +210,7 @@ a:hover {
     display: block;
     border-radius: 10px;
     background: linear-gradient(135deg, #2563EB, #7C3AED);
-    color: wheat;
+    color: white;
     transition: 0.3s;
 }
 
