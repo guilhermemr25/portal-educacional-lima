@@ -1,38 +1,58 @@
  * {
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
- }
+ padding: 0;
+ margin: 0;
+ box-sizing: border-box;
+}
 
- body {
+body {
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    background-color: #f8fbff;
- }
+    background-color: #edeff3;
+}
+
+h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #0F172A;
+}
 
 h2 {
     font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #0F172A;
 }
 
-#inicio {
-    background-color: #06142E;
-    color: white;
-    padding: 30px;
+p {
+   color: #475569;
+}
+
+#head {
+    background-color: #0B132B;
     display: flex;
-    justify-content: space-between;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 20px;
+    gap: 30px;
     align-items: center;
 }
 
-#inicio a {
-    color: white;
-    text-decoration: none;
-    border: 1px solid white;
-    padding: 12px;
-    border-radius: 5px;
+#head a:hover { /*Hover é responsavel por indicar o que vai acontecer ao passar o maouse por cima*/
+    background-color: #2563EB;
+    transform: translateY(-4px); /*Faz o card subir*/
 }
 
-#inicio img {
-    width: 130px;
-    height: 100%;
+#head a {
+    text-decoration: none;
+    transition: 0.2s;
+    background-color: #2a3f6e;
+    color: white;
+    border-radius: 20px;
+    padding: 8px 12px;
+    margin: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#head img {
+    width: 75%;
 }
 
 #banner {
