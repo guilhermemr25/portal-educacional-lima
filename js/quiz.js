@@ -147,7 +147,7 @@ perguntas[indiceAtual].alternativas.forEach(function(alternativa) {
 botaoIniciar.addEventListener("click", function() {
     botaoIniciar.style.display = "none";
     quiz.style.display = "block";
-
+    botaoProxima.style.display = "none"
     mostrarPergunta();
 });
 
