@@ -6,23 +6,25 @@
 
 body {
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    background-color: gainsboro;
-    display: flex;
-    flex-direction: column;
-    height: 100%;
+    background-color: #edeff3;
 }
+
 h1 {
     font-family: Georgia, 'Times New Roman', Times, serif;
-    color:white
+    color: #0F172A;
 }
 
 h2 {
     font-family: Georgia, 'Times New Roman', Times, serif;
-    color: black;
+    color: #0F172A;
+}
+
+p {
+   color: #475569;
 }
 
 #head {
-    background-color: black;
+    background-color: #0B132B;
     display: flex;
     flex-wrap: wrap;
     justify-content: space-around;
@@ -32,14 +34,14 @@ h2 {
 }
 
 #head a:hover { /*Hover é responsavel por indicar o que vai acontecer ao passar o maouse por cima*/
-    background-color: gray;
-    transform: translateY(-4px); /*Faz o card subir*/
+    background-color: #2563EB;
 }
 
 #head a {
     text-decoration: none;
+    transition: 0.2s;
+    background-color: #2a3f6e;
     color: white;
-    border: 1px solid white;
     border-radius: 20px;
     padding: 8px 12px;
     margin: 10px;
@@ -52,9 +54,14 @@ h2 {
     width: 75%;
 }
 
+
 #materia , main{
     text-align: center;
     flex:1;
+}
+
+#materia h2 {
+    margin-top: 30px;
 }
 
 #cards {
@@ -70,40 +77,155 @@ h2 {
     padding: 20px;
     border-radius: 20px;
     margin: 20px;
+    margin-bottom: 0px;
+    margin-top: 0px;
     height: 100%;
+    box-shadow: 0 2px 6px rgb(143, 143, 143);
+    transition: 0.3s;
     width: 100%;
+    height: 100%;
+    border-top: 3px solid #2563EB;
 }
 
 .card h3, h2, p {
     padding-left:  20px;
     padding-bottom: 20px;
 }
+
 .card .tags {
     list-style: none;
     display: flex;
+    flex-direction: row;
     flex-wrap: wrap;
     gap: 8px;
+    align-items: center;
     margin-top: 20px;
     padding-left: 20px;
 }
+
 .card .tags li a {
-    display: inline-block;
+    display: block;
     background-color: #ffffff;
     color: #1f2937;
     font-size: 12px;
-    font-weight: 700;
+    font-weight: 700px;
     padding: 6px 14px;
     border-radius: 50px;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
-    border: 1px solid #3a0a9b;
     text-decoration: none;
     transition: 0.2s;
+    border: 1px solid #2563EB;
+    min-width: 170px;
+}
+
+.card-socio {
+    background-color: aliceblue;
+    padding: 20px;
+    border-radius: 20px;
+    margin: 20px;
+    margin-bottom: 0px;
+    margin-top: 0px;
+    height: 100%;
+    box-shadow: 0 2px 6px rgb(143, 143, 143);
+    transition: 0.3s;
+    width: 100%;
+    border-top: 3px solid #7135d8;
+    height: 100%;
+}
+
+.card-socio h3, h2, p {
+    padding-left:  20px;
+    padding-bottom: 20px;
 }
 
 .card .tags li a:hover {
-    background-color: #3a0a9b;
     color: #ffffff;
     transform: translateY(-2px);
+    background-color: #2563EB;
+}
+
+.card-socio .tags-socio {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    margin-top: 20px;
+    padding-left: 20px;
+}
+
+.card-socio .tags-socio li a {
+    display: block;
+    background-color: #ffffff;
+    color: #1f2937;
+    font-size: 12px;
+    font-weight: 700px;
+    padding: 6px 14px;
+    border-radius: 50px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    text-decoration: none;
+    transition: 0.2s;
+    border: 1px solid #7135d8;
+    min-width: 170px;
+}
+
+.card-socio .tags-socio li a:hover {
+    color: #ffffff;
+    transform: translateY(-2px);
+    background-color: #7135d8;
+}
+
+.card-socio:hover {
+    transform: translateY(-6px);
+}
+
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+#quiz {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.quiz {
+    background-color: aliceblue;
+    padding: 10px;
+    border-radius: 20px;
+    margin-top: 20px;
+    box-shadow: 0 2px 6px rgb(143, 143, 143);
+    transition: 0.3s;
+    width: 45%;
+    margin: 30px;
+}
+
+.quiz h3 {
+    margin: 20px;
+}
+
+.quiz a {
+    text-decoration: none;
+    background: linear-gradient(135deg, #437bf5, #7135d8);
+    color: white;
+    padding: 10px;
+    display: block;
+    margin:auto;
+    margin-bottom: 10px;
+    border-radius: 12px;
+    text-align: center;
+    width: 70%;
+    transition: 0.3s;
+}
+
+.quiz:hover {
+    transform: translateY(-6px);
+}
+
+.quiz a:hover {
+    transform: translateY(-3px);
 }
 
 a  {
@@ -114,15 +236,69 @@ a  {
     display: inline-block;
 }
 
-footer {
-    padding: 30px;
-    background-color: black;
+#socio {
+    color: #7135d8;
+}
+
+#mat {
+    color: #2563EB;
+}
+
+#texto-outras {
+    margin: 0px;
+}
+
+#outras {
     display: flex;
     justify-content: space-between;
+    padding: 20px;
+    align-items: center;
+    gap: 20px;
+}
+
+.card-outras {
+    background-color: aliceblue;
+    padding: 20px;
+    border-radius: 20px;
+    margin: 10px;
+    height: 100%;
+    box-shadow: 0 2px 6px rgb(143, 143, 143);
+    transition: 0.3s;
+    width: 100%;
+}
+
+.card-outras h4, a {
+    padding-left:  10px;
+    padding-bottom: 10px;
+}
+
+.card-outras:hover {
+    transform: translateY(-6px);
+}
+
+.card-outras a {
+    text-decoration: none;
+    transition: 0.2s;
+    background-color: #2a3f6e;
+    color: white;
+    border-radius: 20px;
+    padding: 8px;
+    text-align: center;
+}
+
+.card-outras a:hover {
+    background-color: #2563EB;
+}
+
+footer {
+    padding: 30px;
+    background-color: #0B132B;
+    display: flex;
+    justify-content: space-between;
+    gap: 15%;
     align-items: center;
 }
 
 footer p {
     color: white;
-    padding: 0;
 }

@@ -91,6 +91,14 @@ main {
     border-radius: 20px;
 }
 
+#iniciar-socio {
+    margin: 10px;
+    background-color: #7135d8 ;
+    color: #edeff3;
+    padding: 10px;
+    border-radius: 20px;
+}
+
 #quiz {
     display: none;
 }
@@ -103,10 +111,23 @@ main {
     display: none;
 }
 
+#proxima-socio {
+    display: none;
+}
+
 #proxima {
     display: block;
     margin: auto ;
     background-color: #2563EB ;
+    color: #edeff3;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+#proxima-socio {
+    display: block;
+    margin: auto ;
+    background-color: #7135d8 ;
     color: #edeff3;
     padding: 10px;
     border-radius: 20px;
