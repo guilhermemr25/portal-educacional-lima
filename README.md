@@ -3,4 +3,4 @@
 
 Matérias: Matemática e Sociologia
 
-Documentação completa: https://docs.google.com/document/d/1XdJL0OHMFWZAxT2r1mZF7zfjnSwXIhS-IMt057qifpk/edit?usp=sharing
+Documentação completa: https://docs.google.com/document/d/1XdJL0OHMFWZAxT2r1mZF7zfjnSwXIhS-IMt057qifpk/edit?usp=sharing 
