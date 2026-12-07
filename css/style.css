@@ -68,7 +68,7 @@ a:hover {
     background-size: cover; /*preenche o banner*/
     background-position: center;
     height: 300px;
-    
+        
     display: flex;
     flex-direction: row;
     gap: 30px;
