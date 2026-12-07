@@ -40,9 +40,9 @@ p {
     height: 100px;
 }
 
-#head a:hover { /*Hover é responsavel por indicar o que vai acontecer ao passar o maouse por cima*/
+#head a:hover { 
     background-color: #2563EB;
-    transform: translateY(-4px); /*Faz o card subir*/
+    transform: translateY(-4px); 
 }
 
 #head a {
@@ -67,13 +67,13 @@ a {
 
 #banner {
     background: 
-        linear-gradient( /*cria o degrade*/
+        linear-gradient( 
             rgba(0, 0, 0, 0.5),
-            rgba(0, 0, 0, 0.5) /*representa a cor que vc quer. O ultimo num. sempre sera a transparencia (50%)*/
+            rgba(0, 0, 0, 0.5) 
         ),
-        url("../../assets/img/dicas_img/organizacao.png"); /*Coloca a img (n precisa por no html)*/
+        url("../../assets/img/dicas_img/organizacao.png"); 
 
-    background-size: cover; /*preenche o banner*/
+    background-size: cover; 
     background-position: center;
     height: 300px;
     
@@ -88,13 +88,13 @@ a {
 
 #banner2 {
     background: 
-        linear-gradient( /*cria o degrade*/
+        linear-gradient( 
             rgba(0, 0, 0, 0.5),
-            rgba(0, 0, 0, 0.5) /*representa a cor que vc quer. O ultimo num. sempre sera a transparencia (50%)*/
+            rgba(0, 0, 0, 0.5) 
         ),
-        url("../../assets/img/dicas_img/menino_estudo.png"); /*Coloca a img (n precisa por no html)*/
+        url("../../assets/img/dicas_img/menino_estudo.png"); 
 
-    background-size: cover; /*preenche o banner*/
+    background-size: cover; 
     background-position: center;
     height: 300px;
     
@@ -110,13 +110,13 @@ a {
 
 #banner3 {
     background: 
-        linear-gradient( /*cria o degrade*/
+        linear-gradient( 
             rgba(0, 0, 0, 0.5),
-            rgba(0, 0, 0, 0.5) /*representa a cor que vc quer. O ultimo num. sempre sera a transparencia (50%)*/
+            rgba(0, 0, 0, 0.5) 
         ),
-        url("../../assets/img/dicas_img/tecnicas.png"); /*Coloca a img (n precisa por no html)*/
+        url("../../assets/img/dicas_img/tecnicas.png"); 
 
-    background-size: cover; /*preenche o banner*/
+    background-size: cover; 
     background-position: center;
     height: 300px;
     
@@ -131,13 +131,13 @@ a {
 
 #banner4 {
     background: 
-        linear-gradient( /*cria o degrade*/
+        linear-gradient( 
             rgba(0, 0, 0, 0.5),
-            rgba(0, 0, 0, 0.5) /*representa a cor que vc quer. O ultimo num. sempre sera a transparencia (50%)*/
+            rgba(0, 0, 0, 0.5) 
         ),
-        url("../../assets/img/dicas_img/matematica.png"); /*Coloca a img (n precisa por no html)*/
+        url("../../assets/img/dicas_img/matematica.png"); 
 
-    background-size: cover; /*preenche o banner*/
+    background-size: cover; 
     background-position: center;
     height: 300px;
     
@@ -152,13 +152,13 @@ a {
 
 #banner5 {
     background: 
-        linear-gradient( /*cria o degrade*/
+        linear-gradient( 
             rgba(0, 0, 0, 0.5),
-            rgba(0, 0, 0, 0.5) /*representa a cor que vc quer. O ultimo num. sempre sera a transparencia (50%)*/
+            rgba(0, 0, 0, 0.5) 
         ),
-        url("../../assets/img/dicas_img/sociologia.png"); /*Coloca a img (n precisa por no html)*/
+        url("../../assets/img/dicas_img/sociologia.png"); 
 
-    background-size: cover; /*preenche o banner*/
+    background-size: cover; 
     background-position: center;
     height: 300px;
     
@@ -173,13 +173,13 @@ a {
 
 #banner6 {
     background: 
-        linear-gradient( /*cria o degrade*/
+        linear-gradient( 
             rgba(0, 0, 0, 0.5),
-            rgba(0, 0, 0, 0.5) /*representa a cor que vc quer. O ultimo num. sempre sera a transparencia (50%)*/
+            rgba(0, 0, 0, 0.5) 
         ),
-        url("../../assets/img/dicas_img/materiais.png"); /*Coloca a img (n precisa por no html)*/
+        url("../../assets/img/dicas_img/materiais.png"); 
 
-    background-size: cover; /*preenche o banner*/
+    background-size: cover; 
     background-position: center;
     height: 300px;
     
@@ -316,10 +316,10 @@ a {
 }
 
 .card1 a {
-    display: inline-block; /* Faz o navegador respeitar o padding vertical */
+    display: inline-block; 
     background-color: black;
     width: 30%;
-    transition: 0.5s; /*comando novo: adiciona um "surgimento" do item conforme o tempo delimitado*/
+    transition: 0.5s; 
     text-align: center;
     margin-top: 16px;
     padding: 12px;
@@ -328,7 +328,7 @@ a {
 }
 
 .card1 a:hover {
-    transform: translateY(-8px); /*Faz o card subir*/
+    transform: translateY(-8px); 
 }
 
 hr {
@@ -362,12 +362,12 @@ hr {
 }
 
 #final a:hover {
-    transform: translateY(-8px); /*Faz o card subir*/
+    transform: translateY(-8px); 
     transition: 0.5s;
 }
 
 #exemplo a:hover {
-    transform: translateY(-8px); /*Faz o card subir*/
+    transform: translateY(-8px); 
     transition: 0.5s;
 }
 
@@ -390,7 +390,7 @@ footer p {
     color: white;
 }
 
-#footer a:hover { /*Hover é respindavel por indicar o que vai acontecer ao passar o maouse por cima*/
+#footer a:hover { 
     background-color: #2563EB;
     transition: 0.2s;
 }

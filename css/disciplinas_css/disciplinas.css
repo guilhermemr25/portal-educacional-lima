@@ -33,7 +33,7 @@ p {
     align-items: center;
 }
 
-#head a:hover { /*Hover é responsavel por indicar o que vai acontecer ao passar o maouse por cima*/
+#head a:hover { 
     background-color: #2563EB;
 }
 

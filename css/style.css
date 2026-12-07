@@ -59,13 +59,13 @@ a:hover {
 
 #banner {
     background: 
-        linear-gradient( /*cria o degrade*/
+        linear-gradient( 
             rgba(0, 0, 0, 0.2),
-            rgba(0, 0, 0, 0.2) /*representa a cor que vc quer. O ultimo num. sempre sera a transparencia (50%)*/
+            rgba(0, 0, 0, 0.2) 
         ),
-        url("../assets/img/fundo.png"); /*Coloca a img (n precisa por no html)*/
+        url("../assets/img/fundo.png"); 
 
-    background-size: cover; /*preenche o banner*/
+    background-size: cover; 
     background-position: center;
     height: 300px;
         
@@ -261,7 +261,7 @@ footer p {
     color: white;
 }
 
-#footer a:hover { /*Hover é respindavel por indicar o que vai acontecer ao passar o maouse por cima*/
+#footer a:hover { 
     background-color: #2563EB;
     transition: 0.2s;
 }

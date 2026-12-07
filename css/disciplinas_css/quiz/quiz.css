@@ -46,9 +46,9 @@ p {
     align-items: center;
 }
 
-#head a:hover { /*Hover é responsavel por indicar o que vai acontecer ao passar o maouse por cima*/
+#head a:hover { 
     background-color: #2563EB;
-    transform: translateY(-4px); /*Faz o card subir*/
+    transform: translateY(-4px); 
 }
 
 #head a {
@@ -80,7 +80,7 @@ main {
     padding: 20px;
     width: 100%;
     align-items: center;
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.276); /*adicona as sombras e a cor dela na tela*/
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.276); 
 }
 
 #iniciar {
@@ -140,7 +140,7 @@ main {
     margin: 40px auto;
     padding: 30px;
     border-radius: 15px;
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.276); /*adicona as sombras e a cor dela na tela*/
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.276); 
 }
 
 #alternativas {
