@@ -1,0 +1,241 @@
+* {
+ padding: 0;
+ margin: 0;
+ box-sizing: border-box;
+}
+
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #edeff3;
+}
+
+h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #0F172A;
+}
+
+h2 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: #0F172A;
+}
+
+p {
+   color: #475569;
+}
+
+#head {
+    background-color: #0B132B;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 20px;
+    gap: 30px;
+    align-items: center;
+}
+
+#head a:hover { /*Hover é responsavel por indicar o que vai acontecer ao passar o maouse por cima*/
+    background-color: #2563EB;
+}
+
+#head a {
+    text-decoration: none;
+    transition: 0.2s;
+    background-color: #2a3f6e;
+    color: white;
+    border-radius: 20px;
+    padding: 8px 12px;
+    margin: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#head img {
+    width: 75%;
+}
+
+#materia {
+    text-align: center;
+    margin: 20px;
+    padding: 20px;
+}
+
+#materia h1 {
+    padding: 10px;
+    font-size: 50px;
+}
+
+#materia p {
+    padding: 10px;
+    font-size: 20px;
+}
+
+#conteudo {
+    margin: 20px;
+}
+
+#conteudo p {
+    font-size: 18px;
+}
+
+.video-card h2, p {
+    margin: 10px;
+}
+
+.video-container iframe {
+    min-width: 100%;
+    height: 600px;
+    border: none;
+    margin-bottom: 10px;
+    margin: 10px;
+    border-radius: 15px;
+}
+
+.video-card, .resumo, .exercicios {
+    background-color: white;
+    padding: 25px;
+    min-height: 100%;
+    border-radius: 30px;
+}
+
+.resumo {
+    margin: 20px
+}
+
+strong {
+    color: black;
+    font-weight: bold;
+}
+
+.resumo ul {
+    display: flex;
+    padding: 12px;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+
+.resumo li {
+    background-color: aliceblue;
+    padding: 20px;
+    margin: 20px;
+    font-size: 17px;
+    color: black;
+    border-radius: 30px;
+    margin-bottom: 10px;
+}
+
+.exercicios {
+    margin: 20px;
+}
+
+.exercicios h3 {
+    margin: 10px;
+}
+
+.questao {
+    background-color: whitesmoke;
+    margin-top: 20px;
+    border-radius: 12px;
+    padding: 20px;
+}
+.btn-resposta {
+    background: linear-gradient(135deg, #437bf5, #7135d8);
+    color: azure;
+    padding: 10px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.btn-resposta:hover  {
+     background-color: rgb(73, 96, 199);;
+     display: block;
+}
+
+.gabarito {
+    background-color: aliceblue;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 10px;
+    display: none;
+}
+
+.btn-resposta:hover + .gabarito {
+    display: block;
+} 
+
+#quiz {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.quiz {
+    background-color: aliceblue;
+    padding: 10px;
+    border-radius: 20px;
+    margin-top: 20px;
+    box-shadow: 0 2px 6px rgb(143, 143, 143);
+    transition: 0.3s;
+    width: 97%;
+    margin: auto;
+}
+
+.quiz h2 {
+    margin: 20px;
+    margin-bottom: 10px;
+}
+
+.quiz p {
+    font-size: 20px;
+    padding: 12px;
+}
+
+.quiz a {
+    text-decoration: none;
+    background: linear-gradient(135deg, #437bf5, #7135d8);
+    color: white;
+    padding: 10px;
+    display: block;
+    margin:auto;
+    margin-bottom: 10px;
+    border-radius: 12px;
+    text-align: center;
+    width: 70%;
+    transition: 0.3s;
+}
+
+.quiz:hover {
+    transform: translateY(-6px);
+}
+
+.quiz a:hover {
+    transform: translateY(-3px);
+}
+
+footer {
+    padding: 30px;
+    background-color: #0B132B;
+    display: flex;
+    justify-content: center;
+    gap: 15%;
+    align-items: center;
+}
+
+footer p {
+    color: white;
+}
+
+#footer a:hover { /*Hover é respindavel por indicar o que vai acontecer ao passar o maouse por cima*/
+    background-color: #2563EB;
+    transition: 0.2s;
+}
+
+#footer a {
+    background-color: #2a3f6e;
+    text-decoration: none;
+    color: white;
+    border-radius: 30px;
+    padding: 20px;
+    margin-right: 170px;
+    font-weight: bold;
+    text-align: center;
+}
