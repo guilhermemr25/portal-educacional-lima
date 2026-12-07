@@ -72,6 +72,17 @@ p {
 
 #conteudo {
     margin: 20px;
+    background-color: white;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+#conteudo h2 {
+    margin-bottom: 20px
+}
+
+#conteudo h3 {
+    margin: 20px;
 }
 
 #conteudo p {
