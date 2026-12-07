@@ -33,9 +33,9 @@ p {
     align-items: center;
 }
 
-#head a:hover { /*Hover é responsavel por indicar o que vai acontecer ao passar o maouse por cima*/
+#head a:hover { 
     background-color: #2563EB;
-    transform: translateY(-4px); /*Faz o card subir*/
+    transform: translateY(-4px); 
 }
 
 #head a {
@@ -75,13 +75,13 @@ p {
     color: white;
     text-decoration: none;
     width: 50%;
-    transition: 0.5s; /*comando novo: adiciona um "surgimento" do item conforme o tempo delimitado*/
+    transition: 0.5s; 
     text-align: center;
-    display: block; /*novo comando: block faz a linha ocupar o espaço interiro do card*/
+    display: block; 
 }
 
 #banner a:hover {
-    transform: translateY(-8px); /*Faz o card subir*/
+    transform: translateY(-8px); 
 }
 
 #banner img {
@@ -130,16 +130,16 @@ p {
     text-align: left;
     border-radius: 10px;
     border-top: 10px solid #7135d8;
-    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06); /*adicona as sombras e a cor dela na tela*/
-    transition: 0.5s; /*comando novo: adiciona um "surgimento" do item conforme o tempo delimitado*/
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06); 
+    transition: 0.5s; 
 }
 
-.card:hover { /*Comando respondavel por fazer algo quando passa o mouse*/
+.card:hover { 
     transform: translateY(-10px);
 }
 
-.card a:hover { /*Comando respondavel por fazer algo quando passa o mouse*/
-    transform: translateY(-8px); /*Faz o card subir*/
+.card a:hover { 
+    transform: translateY(-8px); 
 
     background-color: #1D4ED8;
 }
@@ -150,11 +150,11 @@ p {
     color: white; 
     background-color: #2563EB;
     color: white; 
-    transition: 0.5s; /*comando novo: adiciona um "surgimento" do item conforme o tempo delimitado*/
+    transition: 0.5s; 
     text-decoration: none;
     width: 80%;
     text-align: center;
-    display: block; /*novo comando: block faz a linha ocupar o espaço interiro do card*/
+    display: block; 
 }
 
 .card h4 {
@@ -185,7 +185,7 @@ footer p {
     color: white;
 }
 
-#footer a:hover { /*Hover é respindavel por indicar o que vai acontecer ao passar o maouse por cima*/
+#footer a:hover { 
     background-color: #2563EB;
     transition: 0.2s;
 }

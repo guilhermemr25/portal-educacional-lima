@@ -33,9 +33,9 @@ p {
     align-items: center;
 }
 
-#head a:hover { /*Hover é responsavel por indicar o que vai acontecer ao passar o maouse por cima*/
+#head a:hover { 
     background-color: #2563EB;
-    transform: translateY(-4px); /*Faz o card subir*/
+    transform: translateY(-4px); 
 }
 
 #head a {
@@ -61,7 +61,7 @@ p {
     justify-content: space-between;
     align-items: center;
     gap: 30px;
-    padding: 20px;
+    padding: 40px;
     background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #312e81 100%);
     color: white;
 }
@@ -91,7 +91,6 @@ p {
 }
 
 #destaques {
-    background-color: #BFF0FF;
     padding: 20px;
 }
 
@@ -161,7 +160,7 @@ p {
 }
 
 .card a:hover {
-    background-color: #06142E;
+    background-color: rgba(121, 74, 251, 0.739);
     transform: translateY(-4px);
 }
 
@@ -180,8 +179,6 @@ a:hover {
     transition: 0.5s;
 }
 
-
-
 footer {
     padding: 30px;
     background-color: #0B132B;
@@ -195,7 +192,7 @@ footer p {
     color: white;
 }
 
-#footer a:hover { /*Hover é respindavel por indicar o que vai acontecer ao passar o maouse por cima*/
+#footer a:hover { 
     background-color: #2563EB;
     transition: 0.2s;
 }
