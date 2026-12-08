@@ -33,9 +33,9 @@ p {
     align-items: center;
 }
 
-#head a:hover { 
+#head a:hover {
     background-color: #2563EB;
-    transform: translateY(-4px); 
+    transform: translateY(-4px);
 }
 
 #head a {
@@ -123,9 +123,7 @@ p {
     background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #312e81 100%);
     width: 1200px;
     padding: 25px;
-    margin-left: 120px;
-    margin-top: 30px;
-    margin-bottom: 30px;
+    margin: auto;
     border-radius: 20px;
 }
 
@@ -195,7 +193,7 @@ footer p {
     color: white;
 }
 
-#footer a:hover { 
+#footer a:hover {
     background-color: #2563EB;
     transition: 0.2s;
 }
